@@ -2,7 +2,7 @@ import asyncio
 import logging
 from aiogram import Bot, Dispatcher
 from src.config import BOT_TOKEN
-from src.handlers import commands, packs, emoji
+from src.handlers import commands, packs, emoji, support
 from src.utils.db import init_db
 
 async def main():
@@ -20,6 +20,7 @@ async def main():
     dp = Dispatcher()
 
     # Register routers
+    dp.include_router(support.build_router())
     dp.include_router(commands.router)
     dp.include_router(packs.router)
     dp.include_router(emoji.router)

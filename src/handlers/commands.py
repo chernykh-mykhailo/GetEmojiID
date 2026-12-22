@@ -23,7 +23,8 @@ async def cmd_start(message: Message):
     await message.answer(
         "👋 Hi! Send me a link to a premium emoji pack, a single premium emoji, "
         "or text containing premium emojis to get their IDs.\n\n"
-        "⚙️ Use /settings to configure how emoji information is displayed."
+        "⚙️ Use /settings to configure how emoji information is displayed.\n"
+        "💛 /support — Підтримати / Support"
     )
 
 @router.message(Command("settings"))
