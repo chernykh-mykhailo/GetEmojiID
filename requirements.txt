@@ -2,4 +2,4 @@ aiogram>=3.24,<4
 python-dotenv
 aiosqlite
 emoji
-./vendor/myshcode_support-0.2.0-py3-none-any.whl
+./vendor/myshcode_support-0.3.2-py3-none-any.whl
